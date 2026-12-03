@@ -5,6 +5,7 @@
 
 47news.ru
 akashi.vk-portal.net
+api.dbo-dengi.online
 auth-nsdi.ru
 bcs.ru
 broker.ru
@@ -45,12 +46,14 @@ res-nsdi.ru
 rutubelist.ru
 s7.ru
 s7cdn.online
+sberbank.ru
 sbermegamarket.ru
 sirius.online
 tbank.ru
 techincity.ru
 vk-analytics.ru
 vkuser.net
+volgaparking.ru
 wbbasket.ru
 x5media.ru
 x5static.net
